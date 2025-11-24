@@ -1,0 +1,180 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --electric-blue: #0066ff;
+    --dark-gray: #1a1a1a;
+    --anthracite: #2d2d2d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+/* CURSEUR PERSONNALISÉ - Desktop uniquement */
+@media (min-width: 769px) {
+    * {
+        cursor: none !important;
+    }
+}
+
+/* MOBILE - Curseur normal */
+@media (max-width: 768px) {
+    * {
+        cursor: auto !important;
+    }
+}
+
+/* Classes 3D */
+.perspective-1000 {
+    perspective: 1000px;
+}
+
+.transform-style-3d {
+    transform-style: preserve-3d;
+}
+
+/* Animations 3D */
+@keyframes float3d {
+
+    0%,
+    100% {
+        transform: translate3d(0, 0, 0) rotateX(0) rotateY(0);
+    }
+
+    33% {
+        transform: translate3d(10px, -10px, 20px) rotateX(5deg) rotateY(5deg);
+    }
+
+    66% {
+        transform: translate3d(-5px, 5px, 10px) rotateX(-3deg) rotateY(-3deg);
+    }
+}
+
+@keyframes gradient-x {
+
+    0%,
+    100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+.animate-gradient-x {
+    background-size: 200% 200%;
+    animation: gradient-x 3s ease infinite;
+}
+
+.float-3d {
+    animation: float3d 6s ease-in-out infinite;
+}
+
+/* Effets de glassmorphism */
+.glass-effect {
+    background: rgba(255, 255, 255, 0.1);
+    /* Préfixe pour Safari */
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Holographic effect */
+.holographic {
+    background: linear-gradient(125deg,
+            transparent 30%,
+            rgba(0, 102, 255, 0.1) 50%,
+            transparent 70%);
+    background-size: 200% 200%;
+    animation: holographic 3s ease-in-out infinite;
+}
+
+@keyframes holographic {
+
+    0%,
+    100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+/* Scrollbar personnalisée */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--electric-blue);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #0052cc;
+}
+
+/* Text selection */
+::selection {
+    background: var(--electric-blue);
+    color: white;
+}
+
+/* Loading animation */
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+/* Gradient text */
+.gradient-text {
+    background: linear-gradient(135deg, var(--electric-blue), #00ccff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Backdrop blur support */
+@supports (backdrop-filter: blur(10px)) {
+    .backdrop-blur-md {
+        backdrop-filter: blur(12px);
+    }
+}
+
+/* Optimisations de performance */
+.will-change-transform {
+    will-change: transform;
+}
+
+/* Print styles */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+}
