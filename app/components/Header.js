@@ -147,6 +147,7 @@ export default function Header() {
                                     </motion.a>
                                 ))}
                                 <motion.button
+                                    href={`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`}
                                     className="w-full mt-4 px-6 py-4 bg-gradient-to-r from-electric-blue to-cyan-400 text-white rounded-xl font-semibold hover:shadow-2xl hover:shadow-electric-blue/40 transition-all duration-300"
                                     whileTap={{ scale: 0.95 }}
                                 >
