@@ -146,13 +146,16 @@ export default function Header() {
                                         {item.name}
                                     </motion.a>
                                 ))}
-                                <motion.button
+                                <motion.a
                                     href={`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`}
-                                    className="w-full mt-4 px-6 py-4 bg-gradient-to-r from-electric-blue to-cyan-400 text-white rounded-xl font-semibold hover:shadow-2xl hover:shadow-electric-blue/40 transition-all duration-300"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="w-full mt-4 px-6 py-4 bg-gradient-to-r from-electric-blue to-cyan-400 text-white rounded-xl font-semibold hover:shadow-2xl hover:shadow-electric-blue/40 transition-all duration-300 flex justify-center"
                                     whileTap={{ scale: 0.95 }}
                                 >
                                     Participer
-                                </motion.button>
+                                </motion.a>
+
                             </div>
                         </motion.div>
                     )}
