@@ -50,7 +50,7 @@ export default function AboutSection() {
     ];
 
     // Numéro WhatsApp
-    const whatsappNumber = "237620732026"; // remplace par ton numéro
+    const whatsappNumber = "237696786907"; // remplace par ton numéro
     const whatsappMessage = encodeURIComponent("Blacklist : je veux Rejoindre l'Aventure !"); // message à envoyer
 
 
@@ -350,7 +350,7 @@ export default function AboutSection() {
                     viewport={{ once: true }}
                     className="text-center mt-16"
                 >
-                    <motion.button
+                    <motion.a
                         href={`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`}
                         className="px-8 py-4 bg-gradient-to-r from-black to-black text-white rounded-2xl font-bold text-lg hover:shadow-2xl hover:shadow-cyan-500/30 transition-all duration-300 flex items-center space-x-3 mx-auto cursor-pointer group"
                         whileHover={{ scale: 1.05, y: -2 }}
@@ -361,7 +361,7 @@ export default function AboutSection() {
                         <motion.div
                             className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -skew-x-12 transform translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700"
                         />
-                    </motion.button>
+                    </motion.a>
                 </motion.div>
             </div>
 

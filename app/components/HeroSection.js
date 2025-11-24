@@ -259,7 +259,7 @@ export default function HeroSection() {
             </motion.div>
 
             {/* Contenu principal avec effets 3D adaptatifs */}
-            <div className="container mx-auto px-4 text-center relative z-10">
+            <div className="container mx-auto px-4 pb-10 text-center relative z-10">
                 <motion.div
                     style={!isMobile ? {
                         rotateX,

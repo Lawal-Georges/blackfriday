@@ -24,7 +24,7 @@ export default function Header() {
     ];
 
     // Numéro WhatsApp
-    const whatsappNumber = "237620732026"; // remplace par ton numéro
+    const whatsappNumber = "237696786907"; // remplace par ton numéro
     const whatsappMessage = encodeURIComponent("Blacklist : je veux participer !"); // message à envoyer
 
     return (

@@ -51,7 +51,7 @@ export default function Footer() {
     }, []);
 
     // Numéro WhatsApp
-    const whatsappNumber = "237620732026"; // remplace par ton numéro
+    const whatsappNumber = "237696786907"; // remplace par ton numéro
     const whatsappMessage = encodeURIComponent("Blacklist : je veux Rejoindre l'Aventure !"); // message à envoyer
 
 
@@ -125,7 +125,7 @@ export default function Footer() {
                         </p>
 
                         <div className="flex flex-wrap gap-4 mb-6">
-                            <motion.button
+                            <motion.a
                                 href={`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`}
                                 className="px-6 py-3 bg-gradient-to-r from-cyan-500 to-black text-white rounded-xl font-semibold hover:shadow-2xl hover:shadow-cyan-500/30 transition-all duration-300 flex items-center space-x-2 group cursor-pointer relative overflow-hidden"
                                 whileHover={{ scale: 1.05, y: -2 }}
@@ -136,9 +136,9 @@ export default function Footer() {
                                 <motion.div
                                     className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -skew-x-12 transform translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700"
                                 />
-                            </motion.button>
+                            </motion.a>
 
-                            <motion.button
+                            <motion.a
                                 href={`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`}
                                 className="px-6 py-3 border-2 border-cyan-400/50 text-cyan-300 rounded-xl font-semibold hover:bg-cyan-400/10 transition-all duration-300 flex items-center space-x-2 cursor-pointer"
                                 whileHover={{ scale: 1.05, y: -2 }}
@@ -146,7 +146,7 @@ export default function Footer() {
                             >
                                 <Send className="w-4 h-4" />
                                 <span>Nous Contacter</span>
-                            </motion.button>
+                            </motion.a>
                         </div>
 
 
